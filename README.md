@@ -16,13 +16,56 @@
 - **로그인 / 로그아웃:** Firebase Authentication 기반 인증 및 `authStateChanges()`를 통한 자동 화면 분기
 - **회원 정보 저장:** 가입 시 입력한 이름을 Firebase Auth `displayName` 및 Cloud Firestore `users` 컬렉션에 저장해 상단 앱바와 마이페이지에 표시
 
-### 자율 선 기능
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/2a8d4548-d34b-4fe0-b7d3-22ea3c87f8d2" width="360" alt="회원가입" /><br />
+      <sub>회원가입</sub>
+    </td>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/9f22472f-b962-44df-853c-7891fe0e21b4" width="380" alt="로그인" /><br />
+      <sub>로그인</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+### 자율 선택 기능
 1. **레시피 탐색·필터링·정렬**
    - 식약처 레시피 DB에서 메뉴명, 재료, 조리법, 열량·영양성분(탄수화물·단백질·지방·나트륨), 건강 조리 팁, 단계별 조리 순서 및 이미지 조회
    - 메뉴명·재료 실시간 키워드 검색, 조리방법별(`전체`, `찌기`, `끓이기`, `볶기`, `굽기`, `튀기기`, `기타`) 필터링, 영양 기준별(`기본순`, `저칼로리순`, `고단백순`, `저나트륨순`) 정렬
-2. **개인화 북마크 및 나만의 요리 기록 (Firestore 연동)**
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/16886ec3-1cca-4145-8159-ae9c76b17cbf" width="760" alt="레시피 탐색 및 필터 화면" /><br />
+      <sub>레시피 탐색 및 필터·정렬</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+2. **개인화 북마크 및 한줄 메모&별점**
    - 관심 레시피 즐겨찾기(북마크) 추가·삭제 및 마이페이지 실시간 조회
    - 레시피 상세 화면에서 직접 별점(1~5점)과 한줄 메모를 작성·수정하여 사용자 UID별 Firestore 문서에 저장
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/user-attachments/assets/d3817a26-208c-47db-a41d-4c05bcea552a" width="760" alt="레시피 상세 및 마이페이지 화면" /><br />
+      <sub>마이페이지</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ### 기술 스택 및 폴더 구조
 - **Frontend:** Flutter Web
